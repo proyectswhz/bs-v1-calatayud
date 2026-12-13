@@ -1,6 +1,7 @@
 <script setup>
 import NavBar from './components/NavBar.vue'
 import Carrusel from './components/Carrusel.vue'
+import Carta from './components/Carta.vue'
 
 const slides = [
   {
@@ -25,9 +26,67 @@ const slides = [
     texto: 'Un espacio cómodo para estudiar, trabajar o charlar.'
   }
 ]
+
+const productos = [
+  {
+    id: 1,
+    nombre: 'Café con leche',
+    descripcion: 'Café espresso con leche cremosa, perfecto para empezar el día.',
+    precio: 1.5,
+    imagen: 'https://images.unsplash.com/photo-1485808191679-5f86510681a2?w=800&h=600&fit=crop',
+    esNuevo: false,
+    esVegano: true
+  },
+  {
+    id: 2,
+    nombre: 'Tostada de aguacate',
+    descripcion: 'Pan artesanal con aguacate, tomate y un toque de aceite de oliva.',
+    precio: 3.8,
+    imagen: 'https://images.unsplash.com/photo-1541519227354-08fa5d50c44d?w=800&h=600&fit=crop',
+    esNuevo: true,
+    esVegano: true
+  },
+  {
+    id: 3,
+    nombre: 'Croissant de mantequilla',
+    descripcion: 'Croissant recién horneado, crujiente por fuera y tierno por dentro.',
+    precio: 1.8,
+    imagen: 'https://images.unsplash.com/photo-1555507036-ab1f4038808a?w=800&h=600&fit=crop',
+    esNuevo: false,
+    esVegano: false
+  },
+  {
+    id: 4,
+    nombre: 'Zumo natural de naranja',
+    descripcion: 'Zumo recién exprimido, sin azúcares añadidos.',
+    precio: 2.5,
+    imagen: 'https://images.unsplash.com/photo-1613478223719-2ab802602423?w=800&h=600&fit=crop',
+    esNuevo: false,
+    esVegano: true
+  },
+  {
+    id: 5,
+    nombre: 'Tarta de queso',
+    descripcion: 'Tarta de queso casera con base de galleta y mermelada.',
+    precio: 3.5,
+    imagen: 'https://images.unsplash.com/photo-1533134242443-d4fd215305ad?w=800&h=600&fit=crop',
+    esNuevo: true,
+    esVegano: false
+  },
+  {
+    id: 6,
+    nombre: 'Té matcha latte',
+    descripcion: 'Té verde matcha con leche suave y espuma.',
+    precio: 3.2,
+    imagen: 'https://images.unsplash.com/photo-1515823064-d6e0c04616a7?w=800&h=600&fit=crop',
+    esNuevo: true,
+    esVegano: true
+  }
+]
 </script>
 
 <template>
   <NavBar />
   <Carrusel :slides="slides" />
+  <Carta :productos="productos" />
 </template>
