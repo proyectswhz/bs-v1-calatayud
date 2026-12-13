@@ -1,5 +1,26 @@
-# Vue 3 + Vite
+# BS-V1 — Web de una cafetería
 
-This template should help get you started developing with Vue 3 in Vite. The template uses Vue 3 `<script setup>` SFCs, check out the [script setup docs](https://v3.vuejs.org/api/sfc-script-setup.html#sfc-script-setup) to learn more.
+Proyecto de la Tarea 1 (nivel fácil) de Desarrollo de Interfaces.  
+Web de la cafetería "Café Calatayud" hecha con Vue 3 y Bootstrap.
 
-Learn more about IDE Support for Vue in the [Vue Docs Scaling up Guide](https://vuejs.org/guide/scaling-up/tooling.html#ide-support).
+## Tecnologías
+
+- Vue 3 (Vite)
+- Bootstrap 5
+
+## Instalación y ejecución
+
+```bash
+npm install
+npm run dev
+```
+
+## Estructura de componentes
+
+- `App.vue`: define los datos (slides, productos, horarios y contacto) y monta la página.
+- `NavBar.vue`: barra de navegación fija con enlaces a las secciones.
+- `Carrusel.vue`: carrusel con imágenes del local/productos.
+- `Carta.vue`: sección de carta que recorre los productos con `v-for`.
+- `Producto.vue`: tarjeta de producto (nombre, descripción, precio, imagen y badges).
+- `Horario.vue`: tabla de horarios con estilo `table-striped`.
+- `PieDePagina.vue`: sección de contacto con dirección y mapa.
