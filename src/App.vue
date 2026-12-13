@@ -2,6 +2,8 @@
 import NavBar from './components/NavBar.vue'
 import Carrusel from './components/Carrusel.vue'
 import Carta from './components/Carta.vue'
+import Horario from './components/Horario.vue'
+import PieDePagina from './components/PieDePagina.vue'
 
 const slides = [
   {
@@ -83,10 +85,29 @@ const productos = [
     esVegano: true
   }
 ]
+
+const horarios = [
+  { dia: 'Lunes', manana: '8:00 - 14:00', tarde: '17:00 - 20:00' },
+  { dia: 'Martes', manana: '8:00 - 14:00', tarde: '17:00 - 20:00' },
+  { dia: 'Miércoles', manana: '8:00 - 14:00', tarde: '17:00 - 20:00' },
+  { dia: 'Jueves', manana: '8:00 - 14:00', tarde: '17:00 - 20:00' },
+  { dia: 'Viernes', manana: '8:00 - 14:00', tarde: '17:00 - 21:00' },
+  { dia: 'Sábado', manana: '9:00 - 14:30', tarde: '17:00 - 21:00' },
+  { dia: 'Domingo', manana: '9:00 - 14:30', tarde: 'Cerrado' }
+]
+
+const contacto = {
+  direccion: 'Calle Mayor, 12, Calatayud',
+  telefono: '976 00 00 00',
+  email: 'hola@cafecalatayud.es',
+  mapaUrl: 'https://www.google.com/maps?q=Calatayud&output=embed'
+}
 </script>
 
 <template>
   <NavBar />
   <Carrusel :slides="slides" />
   <Carta :productos="productos" />
+  <Horario :horarios="horarios" />
+  <PieDePagina :contacto="contacto" />
 </template>
